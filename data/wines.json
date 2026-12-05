@@ -2016,7 +2016,7 @@
     "name": "Barrel Select",
     "vintage": "2020",
     "type": "Red",
-    "qty": 1,
+    "qty": 0,
     "region": "Umpqua Valley, USA",
     "drinkFrom": "2023",
     "drinkTo": "2030",
@@ -2028,7 +2028,20 @@
     "price": "~$30 CAD (est.)",
     "location": "F",
     "notes": "100% Tempranillo; a structured, elegant expression of Tempranillo from the Umpqua Valley showing classic notes of dark fruit, leather, and spice with well-integrated oak.",
-    "imagePath": "images/msgu6291nlvz7.jpg"
+    "imagePath": "images/msgu6291nlvz7.jpg",
+    "tastingHistory": [
+      {
+        "date": "2026-11-26",
+        "rating": 3,
+        "notes": "I liked it, Daniela not so much...smooth",
+        "bottleNum": 1
+      }
+    ],
+    "drankDate": "2026-11-26",
+    "rating": 3,
+    "drinkNotes": "I liked it, Daniela not so much...smooth",
+    "buyAgain": null,
+    "giftedTo": null
   },
   {
     "id": "msgu7decz7vag",
@@ -2508,7 +2521,7 @@
     "name": "RosaMara",
     "vintage": "",
     "type": "Rosé",
-    "qty": 1,
+    "qty": 0,
     "region": "Valtènesi, Italy",
     "drinkFrom": "2024",
     "drinkTo": "2026",
@@ -2521,7 +2534,20 @@
     "price": "~$28 CAD (est.)",
     "location": "K",
     "notes": "Predominantly Groppello with Marzemino, Sangiovese and Barbera; a classic, elegant Valtènesi Chiaretto known for its pale 'flower petal' pink hue and refreshing, delicate acidity.",
-    "imagePath": "images/msh32ars0w82m.jpg"
+    "imagePath": "images/msh32ars0w82m.jpg",
+    "tastingHistory": [
+      {
+        "date": "2026-11-15",
+        "rating": 5,
+        "notes": "Very good",
+        "bottleNum": 1
+      }
+    ],
+    "drankDate": "2026-11-15",
+    "rating": 5,
+    "drinkNotes": "Very good",
+    "buyAgain": null,
+    "giftedTo": null
   },
   {
     "id": "msh33j6dtsngv",
@@ -4212,7 +4238,7 @@
     "name": "Gran Reserva",
     "vintage": "2015",
     "type": "Red",
-    "qty": 1,
+    "qty": 0,
     "region": "Colchagua Valley, Chile",
     "drinkFrom": "2018",
     "drinkTo": "2025",
@@ -4225,7 +4251,20 @@
     "price": "~$22 CAD (est.)",
     "location": "O",
     "notes": "100% Carmenere. A smooth, medium-to-full-bodied red showing ripe dark berries, tobacco, and classic herbal undertones.",
-    "imagePath": "images/mskr5hidwpuuk.jpg"
+    "imagePath": "images/mskr5hidwpuuk.jpg",
+    "tastingHistory": [
+      {
+        "date": "2026-11-15",
+        "rating": 4,
+        "notes": "Very smooth, quite nice",
+        "bottleNum": 1
+      }
+    ],
+    "drankDate": "2026-11-15",
+    "rating": 4,
+    "drinkNotes": "Very smooth, quite nice",
+    "buyAgain": null,
+    "giftedTo": null
   },
   {
     "id": "mskr6anqm49k5",
@@ -6571,5 +6610,95 @@
     "lastValueCheck": null,
     "tastingHistory": [],
     "imagePath": "images/mvjvnzqhv7qk0.jpg"
+  },
+  {
+    "id": "mxb28e7ag7g49",
+    "added": "2026-12-05",
+    "producer": "Château Mo plaisir",
+    "name": "Margaux Cru Bourgeois",
+    "vintage": "2023",
+    "type": "Red",
+    "qty": 1,
+    "region": "Margaux, Bordeaux, France",
+    "drinkFrom": "2024",
+    "drinkTo": "2032",
+    "shelfSection": "",
+    "binCode": "",
+    "titi": false,
+    "fire": 1,
+    "pairings": "pork ribs, grilled meats, roasted vegetables, tomato dishes, mature cheeses",
+    "source": "CB (12/26)",
+    "price": "$59.00 CAD",
+    "location": "",
+    "notes": "",
+    "drankDate": null,
+    "rating": null,
+    "drinkNotes": null,
+    "buyAgain": null,
+    "giftedTo": null,
+    "marketValue": null,
+    "lastValueCheck": null,
+    "tastingHistory": [],
+    "imagePath": "images/mxb28e7ag7g49.jpg"
+  },
+  {
+    "id": "mxb28e7jaqz0j",
+    "added": "2026-12-05",
+    "producer": "Château Boisson",
+    "name": "Bordeaux Rouge",
+    "vintage": 2020,
+    "type": "Red",
+    "qty": 1,
+    "region": "Bordeaux, France",
+    "drinkFrom": "2024",
+    "drinkTo": "2031",
+    "shelfSection": "",
+    "binCode": "",
+    "titi": false,
+    "fire": 0,
+    "pairings": "pork, charcuterie, vegetable tarts, grilled duck, roasted poultry",
+    "source": "CB (12/26)",
+    "price": "$28.00 CAD",
+    "location": "",
+    "notes": "Merlot, Cabernet Franc, and Cabernet Sauvignon blend. Medium-bodied with aromas of dark plum, subtle spices and a hint of vanilla. Lively and refreshing with balanced tannins.",
+    "drankDate": null,
+    "rating": null,
+    "drinkNotes": null,
+    "buyAgain": null,
+    "giftedTo": null,
+    "marketValue": null,
+    "lastValueCheck": null,
+    "tastingHistory": [],
+    "imagePath": "images/mxb28e7jaqz0j.jpg"
+  },
+  {
+    "id": "mxb28e7jxptog",
+    "added": "2026-12-05",
+    "producer": "Domaine du Lendemain",
+    "name": "Carignan Old Vines IGP",
+    "vintage": "2022",
+    "type": "Red",
+    "qty": 1,
+    "region": "Languedoc, France",
+    "drinkFrom": "2024",
+    "drinkTo": "2034",
+    "shelfSection": "",
+    "binCode": "",
+    "titi": false,
+    "fire": 1,
+    "pairings": "charcuterie, grilled meats, slow-cooked dishes, fine cheeses",
+    "source": "CB (12/26)",
+    "price": "$79.00 CAD",
+    "location": "",
+    "notes": "100% Carignan from centenary old vines planted in 1900. Garnet-cherry color with complex dark-berry fruit aromas, spice, and supple tannins.",
+    "drankDate": null,
+    "rating": null,
+    "drinkNotes": null,
+    "buyAgain": null,
+    "giftedTo": null,
+    "marketValue": null,
+    "lastValueCheck": null,
+    "tastingHistory": [],
+    "imagePath": "images/mxb28e7jxptog.jpg"
   }
 ]
