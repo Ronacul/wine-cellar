@@ -1890,7 +1890,7 @@
     "name": "Cirò Rosso Classico Superiore",
     "vintage": "2021",
     "type": "Red",
-    "qty": 1,
+    "qty": 0,
     "region": "Calabria, Italy",
     "drinkFrom": "2023",
     "drinkTo": "2027",
@@ -1902,7 +1902,21 @@
     "price": "~$18 CAD (est.)",
     "location": "F",
     "notes": "100% Gaglioppo; a traditional, rustic red wine with robust tannins and notes of dark berries and Mediterranean herbs, typical of this DOC.",
-    "imagePath": "images/msgtxz8tfxqza.jpg"
+    "imagePath": "images/msgtxz8tfxqza.jpg",
+    "tastingHistory": [
+      {
+        "date": "2026-12-06",
+        "rating": 3,
+        "notes": "Dry, a little acidic...Daniela didn't like it much",
+        "buyAgain": false,
+        "bottleNum": 1
+      }
+    ],
+    "drankDate": "2026-12-06",
+    "rating": 3,
+    "drinkNotes": "Dry, a little acidic...Daniela didn't like it much",
+    "buyAgain": false,
+    "giftedTo": null
   },
   {
     "id": "msgtzefbjl7q8",
@@ -2345,7 +2359,7 @@
     "name": "Vouvray Classique",
     "vintage": "",
     "type": "White",
-    "qty": 2,
+    "qty": 1,
     "region": "Vouvray, Loire Valley, France",
     "drinkFrom": "2023",
     "drinkTo": "2026",
@@ -2358,7 +2372,15 @@
     "price": "~$22 CAD (est.)",
     "location": "K",
     "notes": "100% Chenin Blanc; a fresh, aromatic, and versatile dry to off-dry white wine typical of the Vouvray appellation.",
-    "imagePath": "images/msh2rj6zlsezk.jpg"
+    "imagePath": "images/msh2rj6zlsezk.jpg",
+    "tastingHistory": [
+      {
+        "date": "2026-12-06",
+        "rating": 5,
+        "notes": "Daniela favorite...but used it for ragu cooking wine too :)",
+        "bottleNum": 1
+      }
+    ]
   },
   {
     "id": "msh2smhzisyhx",
